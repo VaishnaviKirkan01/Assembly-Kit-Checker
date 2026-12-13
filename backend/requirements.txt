@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+numpy
+pandas
+scikit-learn
+joblib
+torch
+torchvision
+ultralytics
